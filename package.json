@@ -1,0 +1,15 @@
+{
+  "name": "swe-interview-study",
+  "private": true,
+  "description": "Tools to generate interactive lessons with the aula-interativa skill (see HOW-TO-STUDY.md).",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "check:lessons": "node scripts/lesson-env.mjs"
+  },
+  "devDependencies": {
+    "playwright": "^1.66.1",
+    "sharp": "^0.35.6"
+  }
+}
